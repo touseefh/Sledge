@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "confidence": 1.0,
+    "value": "Eastwood International Airport Terminal Upgrade"
+  },
+  "contract_number": {
+    "confidence": 1.0,
+    "value": "EIA-2026-045"
+  },
+  "change_order_number": {
+    "confidence": 1.0,
+    "value": "CO-127"
+  },
+  "date": {
+    "confidence": 1.0,
+    "value": "2026-09-18"
+  },
+  "requested_by": {
+    "confidence": 1.0,
+    "value": "Robert Williams, Senior Contracts Administrator"
+  },
+  "description": {
+    "confidence": 1.0,
+    "value": "Reinforcement of structural support beams in the west terminal, replacement of damaged underground drainage pipes, installation of additional access control systems, removal of previously approved decorative ceiling work, and correction of an earlier material quantity overestimate."
+  },
+  "amount": {
+    "confidence": 1.0,
+    "value": 34000.0
+  },
+  "schedule_impact_days": {
+    "confidence": 1.0,
+    "value": 13
+  },
+  "approval_status": {
+    "confidence": 1.0,
+    "value": "Pending Approval"
+  },
+  "needs_review": false
+}

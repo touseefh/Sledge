@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "confidence": 1.0,
+    "value": "Silverstone Corporate Plaza"
+  },
+  "contract_number": {
+    "confidence": 1.0,
+    "value": "SCP-2026-310"
+  },
+  "change_order_number": {
+    "confidence": 1.0,
+    "value": "CO-091"
+  },
+  "date": {
+    "confidence": 1.0,
+    "value": "2026-10-17"
+  },
+  "requested_by": {
+    "confidence": 1.0,
+    "value": "James Anderson, Project Manager"
+  },
+  "description": {
+    "confidence": 0.95,
+    "value": "Installing 12 additional office partitions, upgrading the existing lighting system, and adding new electrical outlets on the fifth floor."
+  },
+  "amount": {
+    "confidence": 1.0,
+    "value": 17250.0
+  },
+  "schedule_impact_days": {
+    "confidence": 1.0,
+    "value": 9
+  },
+  "approval_status": {
+    "confidence": 1.0,
+    "value": "Pending Approval"
+  },
+  "needs_review": false
+}

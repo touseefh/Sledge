@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "confidence": 1.0,
+    "value": "Eastwood Civic Performing Arts Hall"
+  },
+  "contract_number": {
+    "confidence": 1.0,
+    "value": "ECA-2025-309"
+  },
+  "change_order_number": {
+    "confidence": 1.0,
+    "value": "CO-073"
+  },
+  "date": {
+    "confidence": 1.0,
+    "value": "2026-10-22"
+  },
+  "requested_by": {
+    "confidence": 1.0,
+    "value": "Thomas Reed, Construction Manager"
+  },
+  "description": {
+    "confidence": 1.0,
+    "value": "Modify stage rigging catwalk steel supports above Gridlines B-E, add motorized acoustic curtain tracks, delete two redundant dimmer rack feeds, and omit temporary painted drywall soffit panels along the south wing."
+  },
+  "amount": {
+    "confidence": 0.0,
+    "value": null
+  },
+  "schedule_impact_days": {
+    "confidence": 1.0,
+    "value": 8
+  },
+  "approval_status": {
+    "confidence": 1.0,
+    "value": "Pending Approval"
+  },
+  "needs_review": true
+}

@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "confidence": 1.0,
+    "value": "ABC Commercial Office Building"
+  },
+  "contract_number": {
+    "confidence": 1.0,
+    "value": "CT-2026-001"
+  },
+  "change_order_number": {
+    "confidence": 1.0,
+    "value": "CO-007"
+  },
+  "date": {
+    "confidence": 1.0,
+    "value": "2026-12-10"
+  },
+  "requested_by": {
+    "confidence": 1.0,
+    "value": "John Smith, Project Manager"
+  },
+  "description": {
+    "confidence": 1.0,
+    "value": "Additional electrical installation is required on the third floor of the ABC Commercial Office Building. The requested work includes installing additional power outlets, upgrading electrical wiring, and adding lighting fixtures to meet the revised building requirements."
+  },
+  "amount": {
+    "confidence": 1.0,
+    "value": 15000.0
+  },
+  "schedule_impact_days": {
+    "confidence": 1.0,
+    "value": 5
+  },
+  "approval_status": {
+    "confidence": 1.0,
+    "value": "Pending Approval"
+  },
+  "needs_review": false
+}

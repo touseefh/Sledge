@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "confidence": 1.0,
+    "value": "Harborview Behavioral Clinic"
+  },
+  "contract_number": {
+    "confidence": 1.0,
+    "value": "HBC-2025-702"
+  },
+  "change_order_number": {
+    "confidence": 1.0,
+    "value": "CO-089"
+  },
+  "date": {
+    "confidence": 1.0,
+    "value": "2026-09-19"
+  },
+  "requested_by": {
+    "confidence": 1.0,
+    "value": "Hannah Brooks, Project Manager"
+  },
+  "description": {
+    "confidence": 1.0,
+    "value": "Install anti-ligature recessed LED fixtures and tamper-resistant wall switches across Patient Wing 2 corridors and four consultation rooms."
+  },
+  "amount": {
+    "confidence": 1.0,
+    "value": 11600.0
+  },
+  "schedule_impact_days": {
+    "confidence": 1.0,
+    "value": 3
+  },
+  "approval_status": {
+    "confidence": 0.45,
+    "value": "Pending Approval"
+  },
+  "needs_review": true
+}

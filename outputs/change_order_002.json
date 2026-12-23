@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "confidence": 1.0,
+    "value": "Riverside Residential Development"
+  },
+  "contract_number": {
+    "confidence": 0.0,
+    "value": null
+  },
+  "change_order_number": {
+    "confidence": 1.0,
+    "value": "CO-014"
+  },
+  "date": {
+    "confidence": 1.0,
+    "value": "2026-11-28"
+  },
+  "requested_by": {
+    "confidence": 1.0,
+    "value": "Sarah Johnson"
+  },
+  "description": {
+    "confidence": 1.0,
+    "value": "Remove decorative stone flooring from the common areas of Building B and replace with standard ceramic flooring."
+  },
+  "amount": {
+    "confidence": 1.0,
+    "value": -8500.0
+  },
+  "schedule_impact_days": {
+    "confidence": 1.0,
+    "value": 0
+  },
+  "approval_status": {
+    "confidence": 1.0,
+    "value": "Approved"
+  },
+  "needs_review": true
+}

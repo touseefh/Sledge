@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sledge.example/schemas/change_order.schema.json",
+  "title": "Construction Change Order Extraction",
+  "description": "Structured extraction output contract for a single construction change-order document.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "project_name",
+    "contract_number",
+    "change_order_number",
+    "date",
+    "requested_by",
+    "description",
+    "amount",
+    "schedule_impact_days",
+    "approval_status",
+    "needs_review"
+  ],
+  "properties": {
+    "project_name": {
+      "$ref": "#/$defs/nullableStringField"
+    },
+    "contract_number": {
+      "$ref": "#/$defs/nullableStringField"
+    },
+    "change_order_number": {
+      "$ref": "#/$defs/nullableStringField"
+    },
+    "date": {
+      "$ref": "#/$defs/nullableDateField"
+    },
+    "requested_by": {
+      "$ref": "#/$defs/nullableStringField"
+    },
+    "description": {
+      "$ref": "#/$defs/nullableStringField"
+    },
+    "amount": {
+      "$ref": "#/$defs/nullableNumberField"
+    },
+    "schedule_impact_days": {
+      "$ref": "#/$defs/nullableIntegerField"
+    },
+    "approval_status": {
+      "$ref": "#/$defs/nullableStringField"
+    },
+    "needs_review": {
+      "type": "boolean",
+      "description": "Deterministically calculated flag indicating whether human review is required."
+    }
+  },
+  "$defs": {
+    "confidence": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "description": "Model-estimated and validation-adjusted confidence score between 0.0 and 1.0. Not a statistically calibrated probability."
+    },
+    "nullableStringField": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["value", "confidence"],
+      "properties": {
+        "value": {
+          "type": ["string", "null"]
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        }
+      }
+    },
+    "nullableDateField": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["value", "confidence"],
+      "properties": {
+        "value": {
+          "type": ["string", "null"],
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        }
+      }
+    },
+    "nullableNumberField": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["value", "confidence"],
+      "properties": {
+        "value": {
+          "type": ["number", "null"]
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        }
+      }
+    },
+    "nullableIntegerField": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["value", "confidence"],
+      "properties": {
+        "value": {
+          "type": ["integer", "null"]
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        }
+      }
+    }
+  }
+}

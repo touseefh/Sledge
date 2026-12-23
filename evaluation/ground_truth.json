@@ -1,0 +1,56 @@
+{
+  "_notes": "Manually labelled ground truth derived strictly from samples/change_order_001.txt through change_order_003.txt. Conflicting/unresolvable fields are labelled null (abstain). Only 3 documents (27 fields) — insufficient for statistically meaningful calibration claims.",
+  "documents": {
+    "change_order_001": {
+      "output_file": "outputs/change_order_001.json",
+      "expected": {
+        "project_name": "ABC Commercial Office Building",
+        "contract_number": "CT-2026-001",
+        "change_order_number": "CO-007",
+        "date": "2026-12-10",
+        "requested_by": "John Smith, Project Manager",
+        "description": "Additional electrical installation on the third floor of ABC Commercial Office Building, including additional power outlets, electrical wiring upgrades, and lighting fixtures.",
+        "amount": 15000.0,
+        "schedule_impact_days": 5,
+        "approval_status": "Pending Approval"
+      },
+      "description_keywords": ["electrical", "third floor", "power outlets", "wiring", "lighting fixtures"],
+      "expected_needs_review": false,
+      "ambiguous_fields": []
+    },
+    "change_order_002": {
+      "output_file": "outputs/change_order_002.json",
+      "expected": {
+        "project_name": "Riverside Residential Development",
+        "contract_number": null,
+        "change_order_number": "CO-014",
+        "date": "2026-11-28",
+        "requested_by": "Sarah Johnson",
+        "description": "Remove decorative stone flooring from Building B common areas and install standard ceramic flooring instead.",
+        "amount": -8500.0,
+        "schedule_impact_days": 0,
+        "approval_status": "Approved"
+      },
+      "description_keywords": ["decorative stone", "building b", "ceramic flooring"],
+      "expected_needs_review": true,
+      "ambiguous_fields": []
+    },
+    "change_order_003": {
+      "output_file": "outputs/change_order_003.json",
+      "expected": {
+        "project_name": "Northside Hospital Expansion",
+        "contract_number": "HOSP-2025-88",
+        "change_order_number": "CO-022",
+        "date": "2026-12-15",
+        "requested_by": "Michael Brown (Site Supervisor)",
+        "description": "Install additional HVAC ventilation ducts, modify existing connections, and relocate two air conditioning units due to mechanical design changes.",
+        "amount": null,
+        "schedule_impact_days": null,
+        "approval_status": "Pending Approval"
+      },
+      "description_keywords": ["hvac", "ventilation ducts", "connections", "air conditioning units"],
+      "expected_needs_review": true,
+      "ambiguous_fields": ["amount", "schedule_impact_days"]
+    }
+  }
+}

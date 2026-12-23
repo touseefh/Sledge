@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "confidence": 1.0,
+    "value": "Northgate University Science Building"
+  },
+  "contract_number": {
+    "confidence": 1.0,
+    "value": "NUSB-25-088"
+  },
+  "change_order_number": {
+    "confidence": 1.0,
+    "value": "CO-114"
+  },
+  "date": {
+    "confidence": 0.0,
+    "value": null
+  },
+  "requested_by": {
+    "confidence": 1.0,
+    "value": "Sarah Mitchell, Director of Construction Operations"
+  },
+  "description": {
+    "confidence": 1.0,
+    "value": "Additional laboratory ventilation, electrical distribution upgrades, fire detection system modifications, and removal of previously planned storage units."
+  },
+  "amount": {
+    "confidence": 1.0,
+    "value": 25500.0
+  },
+  "schedule_impact_days": {
+    "confidence": 1.0,
+    "value": 14
+  },
+  "approval_status": {
+    "confidence": 1.0,
+    "value": "Pending Approval"
+  },
+  "needs_review": true
+}

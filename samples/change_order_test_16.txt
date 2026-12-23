@@ -1,0 +1,33 @@
+CONSTRUCTION CHANGE ORDER REQUEST
+
+Project Name: Eastwood Civic Performing Arts Hall
+Contract Number: ECA-2025-309
+Change Order Number: CO-073
+Date: October 22, 2026
+Requested By: Thomas Reed, Construction Manager
+
+WORK DESCRIPTION
+Modify stage rigging catwalk steel supports above Gridlines B-E, add motorized acoustic curtain tracks, delete two redundant dimmer rack feeds, and omit temporary painted drywall soffit panels along the south wing.
+
+BACKGROUND
+Original Contract Value: $3,100,000.00
+Previously Approved CO-041: $42,000.00 increase
+Previously Approved CO-058: $15,500.00 increase
+Previously Revised Contract Value: $3,157,500.00
+
+COST BREAKDOWN
+Gross additional rigging and acoustic work: $48,000.00
+Credit — deleted dimmer rack feeds: -$6,200.00
+Credit — omitted drywall soffit panels: -$4,300.00
+
+CONFLICTING SUMMARY FIGURES
+Executive Summary Net Change Order Amount: $37,500.00 increase
+Subcontractor Pricing Table Net Change Order Amount: $34,900.00 increase
+Stated Revised Contract Value: $3,193,200.00 (reconciliation pending — does not match either net adjustment figure above)
+
+SCHEDULE IMPACT
+Extend the substantial completion schedule by 8 calendar days.
+
+APPROVAL STATUS
+Approval Status: Pending Approval
+Note: Accounting must reconcile the conflicting net adjustment figures prior to execution.

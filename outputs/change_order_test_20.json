@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "confidence": 1.0,
+    "value": "Pinecrest Municipal Library Annex"
+  },
+  "contract_number": {
+    "confidence": 1.0,
+    "value": "PML-2026-055"
+  },
+  "change_order_number": {
+    "confidence": 1.0,
+    "value": "CO-012"
+  },
+  "date": {
+    "confidence": 0.0,
+    "value": null
+  },
+  "requested_by": {
+    "confidence": 1.0,
+    "value": "Martin Lopez, Site Engineer"
+  },
+  "description": {
+    "confidence": 1.0,
+    "value": "Add acoustic ceiling baffles in the Children's Reading Room, reinforce perimeter wall framing for shelving loads, and relocate two return air grilles."
+  },
+  "amount": {
+    "confidence": 0.0,
+    "value": null
+  },
+  "schedule_impact_days": {
+    "confidence": 1.0,
+    "value": 5
+  },
+  "approval_status": {
+    "confidence": 1.0,
+    "value": "Pending Approval"
+  },
+  "needs_review": true
+}

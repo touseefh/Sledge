@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "confidence": 1.0,
+    "value": "Meridian Research Center — Phase II"
+  },
+  "contract_number": {
+    "confidence": 1.0,
+    "value": "MRM-2026-412"
+  },
+  "change_order_number": {
+    "confidence": 0.0,
+    "value": null
+  },
+  "date": {
+    "confidence": 1.0,
+    "value": "2026-10-08"
+  },
+  "requested_by": {
+    "confidence": 1.0,
+    "value": "Rachel Torres, Senior MEP Engineer"
+  },
+  "description": {
+    "confidence": 1.0,
+    "value": "Install two secondary emergency exhaust dampers in the Level 3 chemical storage corridor, upgrade adjacent motorized actuators to NEMA 4X housings, and tie alarm contacts into the existing building automation panel."
+  },
+  "amount": {
+    "confidence": 1.0,
+    "value": 19750.0
+  },
+  "schedule_impact_days": {
+    "confidence": 1.0,
+    "value": 6
+  },
+  "approval_status": {
+    "confidence": 1.0,
+    "value": "Pending Approval"
+  },
+  "needs_review": true
+}
